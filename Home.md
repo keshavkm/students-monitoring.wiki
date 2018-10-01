@@ -1,0 +1,2 @@
+Welcome to the students-monitoring wiki!
+Now a days many students will be absent for the colleges, so using this project the college faculties can easily monitoring the students by sending messages , by calling through the server.
